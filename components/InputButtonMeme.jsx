@@ -17,10 +17,8 @@ export default function InputButtonMeme() {
     async function fetchMeme() {
       try {
         const response = await axios.get("https://api.imgflip.com/get_memes");
-        console.log(response);
         const data = response.data.data.memes;
         setCompleteMemes(data);
-        console.log(memes);
       } catch (error) {
         console.log(`Error: ${error}`);
       }
